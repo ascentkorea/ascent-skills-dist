@@ -1,8 +1,8 @@
 {
   "root": "skill-proposal-kit",
   "zip": "skill-proposal-kit.zip",
-  "total_files": 24,
-  "total_bytes": 167538,
+  "total_files": 25,
+  "total_bytes": 186204,
   "groups": [
     {
       "key": "1-onepager",
@@ -119,7 +119,7 @@
         {
           "path": "4-selfcheck/lm-skill-selfcheck/SKILL.md",
           "name": "SKILL.md",
-          "size": 10213,
+          "size": 11573,
           "preview": true,
           "note": "자가진단 사용법 · 6단계",
           "url": "kit-docs/4-selfcheck__lm-skill-selfcheck__SKILL.md"
@@ -127,7 +127,7 @@
         {
           "path": "4-selfcheck/lm-skill-selfcheck/cases.example.json",
           "name": "cases.example.json",
-          "size": 5910,
+          "size": 7616,
           "preview": false,
           "note": "케이스 설정 예시 · 주석이 설명이다"
         },
@@ -150,7 +150,7 @@
         {
           "path": "4-selfcheck/lm-skill-selfcheck/scripts/checks.py",
           "name": "checks.py",
-          "size": 28373,
+          "size": 31016,
           "preview": false,
           "note": "채점기 · 고치지 않는다"
         },
@@ -164,7 +164,7 @@
         {
           "path": "4-selfcheck/lm-skill-selfcheck/scripts/make_cases.py",
           "name": "make_cases.py",
-          "size": 8070,
+          "size": 8661,
           "preview": false,
           "note": "케이스 초안 생성"
         },
@@ -188,6 +188,13 @@
           "size": 1127,
           "preview": false,
           "note": "브라우저 점검 + 채점을 한 번에"
+        },
+        {
+          "path": "4-selfcheck/lm-skill-selfcheck/scripts/run_example.py",
+          "name": "run_example.py",
+          "size": 12366,
+          "preview": false,
+          "note": "예시 리포트 실행을 끌고 간다"
         },
         {
           "path": "4-selfcheck/lm-skill-selfcheck/scripts/ui_test.js",
