@@ -1,0 +1,228 @@
+{
+  "root": "skill-proposal-kit",
+  "zip": "skill-proposal-kit.zip",
+  "total_files": 24,
+  "total_bytes": 167538,
+  "groups": [
+    {
+      "key": "1-onepager",
+      "label": "원페이저",
+      "desc": "왜 이 스킬이 필요한가 · 제안의 첫 문서",
+      "entry": "1-onepager/one-pager-guide.md",
+      "files": [
+        {
+          "path": "1-onepager/one-pager-guide.md",
+          "name": "one-pager-guide.md",
+          "size": 6492,
+          "preview": true,
+          "note": "쓰는 법과 비워두면 안 되는 항목",
+          "url": "kit-docs/1-onepager__one-pager-guide.md"
+        },
+        {
+          "path": "1-onepager/one-pager-template.md",
+          "name": "one-pager-template.md",
+          "size": 987,
+          "preview": true,
+          "note": "빈칸만 채우면 되는 뼈대",
+          "url": "kit-docs/1-onepager__one-pager-template.md"
+        }
+      ]
+    },
+    {
+      "key": "2-skill",
+      "label": "스킬",
+      "desc": "스킬 본체를 만드는 재료 · 가이드 · 템플릿 · 공용 캐시",
+      "entry": "2-skill/skill-authoring-guide.md",
+      "files": [
+        {
+          "path": "2-skill/LICENSE.txt",
+          "name": "LICENSE.txt",
+          "size": 1324,
+          "preview": false,
+          "note": ""
+        },
+        {
+          "path": "2-skill/README.md",
+          "name": "README.md",
+          "size": 2003,
+          "preview": true,
+          "note": "키트 안내 · DaaS 템플릿 설명표",
+          "url": "kit-docs/2-skill__README.md"
+        },
+        {
+          "path": "2-skill/scripts/mcp_cache.py",
+          "name": "mcp_cache.py",
+          "size": 13598,
+          "preview": false,
+          "note": "같은 데이터를 두 번 사지 않게 하는 캐시 · 그대로 넣어 쓴다"
+        },
+        {
+          "path": "2-skill/skill-authoring-guide.md",
+          "name": "skill-authoring-guide.md",
+          "size": 14561,
+          "preview": true,
+          "note": "스킬 작성 규약 · 검수가 보는 기준",
+          "url": "kit-docs/2-skill__skill-authoring-guide.md"
+        },
+        {
+          "path": "2-skill/templates/SKILL.md.daas.template",
+          "name": "SKILL.md.daas.template",
+          "size": 5135,
+          "preview": false,
+          "note": "DaaS 스킬 뼈대"
+        },
+        {
+          "path": "2-skill/templates/SKILL.md.saas.template",
+          "name": "SKILL.md.saas.template",
+          "size": 3752,
+          "preview": false,
+          "note": "SaaS 스킬 뼈대"
+        },
+        {
+          "path": "2-skill/templates/skill.yaml.template",
+          "name": "skill.yaml.template",
+          "size": 802,
+          "preview": false,
+          "note": "스킬 메타 뼈대"
+        }
+      ]
+    },
+    {
+      "key": "3-flow",
+      "label": "분석 흐름도",
+      "desc": "승인자가 스킬을 파악하려고 읽는 그림",
+      "entry": "3-flow/flow-diagram-prompt.md",
+      "files": [
+        {
+          "path": "3-flow/brand-tokens.css",
+          "name": "brand-tokens.css",
+          "size": 1538,
+          "preview": false,
+          "note": "흐름도·보고서에 쓰는 색과 글꼴"
+        },
+        {
+          "path": "3-flow/flow-diagram-prompt.md",
+          "name": "flow-diagram-prompt.md",
+          "size": 4323,
+          "preview": true,
+          "note": "흐름도를 만들어 달라고 할 때 그대로 붙여 쓰는 프롬프트",
+          "url": "kit-docs/3-flow__flow-diagram-prompt.md"
+        }
+      ]
+    },
+    {
+      "key": "4-selfcheck",
+      "label": "자가진단 · 평가보고서",
+      "desc": "검수 전에 스스로 채점하고 보고서를 낸다",
+      "entry": "4-selfcheck/lm-skill-selfcheck/SKILL.md",
+      "files": [
+        {
+          "path": "4-selfcheck/lm-skill-selfcheck/SKILL.md",
+          "name": "SKILL.md",
+          "size": 10213,
+          "preview": true,
+          "note": "자가진단 사용법 · 6단계",
+          "url": "kit-docs/4-selfcheck__lm-skill-selfcheck__SKILL.md"
+        },
+        {
+          "path": "4-selfcheck/lm-skill-selfcheck/cases.example.json",
+          "name": "cases.example.json",
+          "size": 5910,
+          "preview": false,
+          "note": "케이스 설정 예시 · 주석이 설명이다"
+        },
+        {
+          "path": "4-selfcheck/lm-skill-selfcheck/references/pricing.md",
+          "name": "pricing.md",
+          "size": 3891,
+          "preview": true,
+          "note": "비용이 정해지는 방식과 근거",
+          "url": "kit-docs/4-selfcheck__lm-skill-selfcheck__references__pricing.md"
+        },
+        {
+          "path": "4-selfcheck/lm-skill-selfcheck/references/rubric.md",
+          "name": "rubric.md",
+          "size": 13314,
+          "preview": true,
+          "note": "S·P·Q·G 10항목 판정 기준",
+          "url": "kit-docs/4-selfcheck__lm-skill-selfcheck__references__rubric.md"
+        },
+        {
+          "path": "4-selfcheck/lm-skill-selfcheck/scripts/checks.py",
+          "name": "checks.py",
+          "size": 28373,
+          "preview": false,
+          "note": "채점기 · 고치지 않는다"
+        },
+        {
+          "path": "4-selfcheck/lm-skill-selfcheck/scripts/doc_style.py",
+          "name": "doc_style.py",
+          "size": 7929,
+          "preview": false,
+          "note": "두 문서가 함께 쓰는 서식"
+        },
+        {
+          "path": "4-selfcheck/lm-skill-selfcheck/scripts/make_cases.py",
+          "name": "make_cases.py",
+          "size": 8070,
+          "preview": false,
+          "note": "케이스 초안 생성"
+        },
+        {
+          "path": "4-selfcheck/lm-skill-selfcheck/scripts/make_price.py",
+          "name": "make_price.py",
+          "size": 13363,
+          "preview": false,
+          "note": "가격 예시 HTML 생성"
+        },
+        {
+          "path": "4-selfcheck/lm-skill-selfcheck/scripts/make_report.py",
+          "name": "make_report.py",
+          "size": 14390,
+          "preview": false,
+          "note": "평가보고서 HTML 생성"
+        },
+        {
+          "path": "4-selfcheck/lm-skill-selfcheck/scripts/run_all.sh",
+          "name": "run_all.sh",
+          "size": 1127,
+          "preview": false,
+          "note": "브라우저 점검 + 채점을 한 번에"
+        },
+        {
+          "path": "4-selfcheck/lm-skill-selfcheck/scripts/ui_test.js",
+          "name": "ui_test.js",
+          "size": 2906,
+          "preview": false,
+          "note": "산출물 브라우저 점검 (로컬 전용)"
+        }
+      ]
+    },
+    {
+      "key": "5-pricing",
+      "label": "가격 예시",
+      "desc": "한 번 돌릴 때 드는 리마 · 근거와 유의사항",
+      "entry": "5-pricing/README.md",
+      "files": [
+        {
+          "path": "5-pricing/README.md",
+          "name": "README.md",
+          "size": 770,
+          "preview": true,
+          "note": "가격 예시를 어떻게 내는가 · 근거 문서가 어디 있는가",
+          "url": "kit-docs/5-pricing__README.md"
+        }
+      ]
+    }
+  ],
+  "loose": [
+    {
+      "path": "README.md",
+      "name": "README.md",
+      "size": 2767,
+      "preview": true,
+      "note": "어느 폴더부터 열면 되는지 · 전체 길잡이",
+      "url": "kit-docs/README.md"
+    }
+  ]
+}
